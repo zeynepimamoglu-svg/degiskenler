@@ -1,0 +1,7 @@
+karakter_ismi="hans"
+karakter_gucu=100000
+karakter_defansı=600000
+karakter_boyu=1.90
+karakter_kilosu=95
+karakter_icin_gerken_guc=80000000
+Karakter_aktifmi=False
